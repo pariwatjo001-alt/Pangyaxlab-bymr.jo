@@ -1,1 +1,0 @@
-# Pangyaxlab-bymr.jo
